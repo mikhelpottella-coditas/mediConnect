@@ -36,6 +36,10 @@ public class Patient {
     @OneToMany(mappedBy = "patient")
     private List<Appointment> appointmentList;
 
+    @OneToOne(cascade = CascadeType.ALL)
+    @JoinColumn(nullable = false,unique = true)
+    private User user;
+
 
 
 }

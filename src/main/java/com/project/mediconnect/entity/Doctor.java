@@ -34,4 +34,8 @@ public class Doctor {
     private List<Appointment> appointmentList;
 
 
+    @OneToOne(cascade = CascadeType.ALL)
+    private User user;
+
+
 }
