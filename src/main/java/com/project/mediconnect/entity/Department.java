@@ -18,7 +18,6 @@ public class Department {
     private String name;
 
     @OneToMany(mappedBy = "department")
-    @JoinColumn(nullable = false,unique = true)
     private List<Doctor>  doctorList;
 
 }
